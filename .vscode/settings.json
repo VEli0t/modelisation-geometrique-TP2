@@ -67,5 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "modelisation-geometrique-TP2.slnx"
+    "dotnet.defaultSolution": "modelisation-geometrique-TP2.slnx",
+    "r.lsp.promptToInstall": false
 }
